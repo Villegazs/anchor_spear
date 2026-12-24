@@ -74,3 +74,31 @@ Plugins/**/Intermediate/*
 
 # Cache files for the editor to use
 DerivedDataCache/*
+
+
+# IDE and OS files
+.idea/
+.vscode/
+*.DotSettings.user
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs and secrets
+*.log
+.env
+.env.*
+
+# Local Claude Code tooling (kept on this PC only)
+/.claude/
+/CLAUDE.md
+/CLAUDE.local.md
+/project.yaml
+/project.local.yaml
+/.worktreeinclude
+/design/
+/docs/
+/production/
+/prototypes/
+/src/
+/studio-tests/
